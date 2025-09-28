@@ -1,0 +1,91 @@
+2025-09-23T00:50:03.677Z [INFO]: # Build environment configured with Standard build compute type: 8GiB Memory, 4vCPUs, 128GB Disk Space
+2025-09-23T00:50:04.495Z [INFO]: # Cloning repository: git@github.com:biscaianet/doctorquest.git
+2025-09-23T00:50:06.035Z [INFO]: 
+2025-09-23T00:50:06.036Z [INFO]: Cloning into 'doctorquest'...
+2025-09-23T00:50:06.036Z [INFO]: # Checking for Git submodules at: /codebuild/output/src674058264/src/doctorquest/.gitmodules
+2025-09-23T00:50:06.045Z [INFO]: # Retrieving environment cache...
+2025-09-23T00:50:06.093Z [WARNING]: ! Unable to write cache: {"code":"ERR_BAD_REQUEST","message":"Request failed with status code 404"})}
+2025-09-23T00:50:06.093Z [INFO]: ---- Setting Up SSM Secrets ----
+2025-09-23T00:50:06.093Z [INFO]: SSM params {"Path":"/amplify/dop9c1coq042n/master/","WithDecryption":true}
+2025-09-23T00:50:06.143Z [WARNING]: !Failed to set up process.env.secrets
+2025-09-23T00:50:06.883Z [INFO]: # No package override configuration found.
+2025-09-23T00:50:06.988Z [INFO]: # Retrieving cache...
+2025-09-23T00:50:07.048Z [INFO]: # Retrieved cache
+2025-09-23T00:50:12.234Z [INFO]: ## Starting Backend Build
+                                 ## Checking for associated backend environment...
+                                 ## No backend environment association found, continuing...
+                                 ## Completed Backend Build
+2025-09-23T00:50:12.240Z [INFO]: ## Starting Frontend Build
+                                 # Starting phase: preBuild
+2025-09-23T00:50:12.240Z [INFO]: # Executing command: npm ci --cache .npm --prefer-offline
+2025-09-23T00:50:28.720Z [WARNING]: npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+2025-09-23T00:50:29.183Z [WARNING]: npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+2025-09-23T00:50:29.330Z [WARNING]: npm warn deprecated glob@7.1.7: Glob versions prior to v9 are no longer supported
+2025-09-23T00:50:30.117Z [WARNING]: npm warn deprecated @humanwhocodes/object-schema@2.0.3: Use @eslint/object-schema instead
+2025-09-23T00:50:30.189Z [WARNING]: npm warn deprecated @humanwhocodes/config-array@0.13.0: Use @eslint/config-array instead
+2025-09-23T00:50:30.510Z [WARNING]: npm warn deprecated @supabase/auth-helpers-shared@0.6.3: This package is now deprecated - please use the @supabase/ssr package instead.
+2025-09-23T00:50:30.662Z [WARNING]: npm warn deprecated @supabase/auth-helpers-nextjs@0.8.7: This package is now deprecated - please use the @supabase/ssr package instead.
+2025-09-23T00:50:31.391Z [WARNING]: npm warn deprecated eslint@8.57.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+2025-09-23T00:50:35.502Z [INFO]: added 480 packages, and audited 481 packages in 18s
+2025-09-23T00:50:35.506Z [INFO]: 154 packages are looking for funding
+                                 run `npm fund` for details
+                                 found 0 vulnerabilities
+2025-09-23T00:50:35.518Z [INFO]: # Completed phase: preBuild
+                                 # Starting phase: build
+2025-09-23T00:50:35.518Z [INFO]: # Executing command: npm run build
+2025-09-23T00:50:35.677Z [INFO]: > doctorquest-platform@0.1.0 build
+                                 > next build
+2025-09-23T00:50:36.287Z [INFO]: ⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache
+2025-09-23T00:50:36.297Z [INFO]: Attention: Next.js now collects completely anonymous telemetry regarding usage.
+2025-09-23T00:50:36.297Z [INFO]: This information is used to shape Next.js' roadmap and prioritize features.
+                                 You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+                                 https://nextjs.org/telemetry
+2025-09-23T00:50:36.352Z [INFO]: ▲ Next.js 14.2.32
+2025-09-23T00:50:36.352Z [INFO]: 
+2025-09-23T00:50:36.425Z [INFO]: Creating an optimized production build ...
+2025-09-23T00:50:47.416Z [WARNING]: <w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (108kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+2025-09-23T00:50:47.539Z [WARNING]: ⚠ Compiled with warnings
+2025-09-23T00:50:47.539Z [WARNING]: ./node_modules/@supabase/realtime-js/dist/module/lib/websocket-factory.js
+                                    A Node.js API is used (process.versions at line: 35) which is not supported in the Edge Runtime.
+                                    Learn more: https://nextjs.org/docs/api-reference/edge-runtime
+                                    Import trace for requested module:
+                                    ./node_modules/@supabase/realtime-js/dist/module/lib/websocket-factory.js
+                                    ./node_modules/@supabase/realtime-js/dist/module/index.js
+                                    ./node_modules/@supabase/supabase-js/dist/module/index.js
+                                    ./node_modules/@supabase/auth-helpers-shared/dist/index.mjs
+                                    ./node_modules/@supabase/auth-helpers-nextjs/dist/index.js
+                                    ./node_modules/@supabase/supabase-js/dist/module/index.js
+                                    A Node.js API is used (process.version at line: 24) which is not supported in the Edge Runtime.
+                                    Learn more: https://nextjs.org/docs/api-reference/edge-runtime
+                                    Import trace for requested module:
+                                    ./node_modules/@supabase/supabase-js/dist/module/index.js
+                                    ./node_modules/@supabase/auth-helpers-shared/dist/index.mjs
+                                    ./node_modules/@supabase/auth-helpers-nextjs/dist/index.js
+2025-09-23T00:50:55.235Z [INFO]: ✓ Compiled successfully
+2025-09-23T00:50:55.240Z [INFO]: Skipping validation of types
+                                 Skipping linting
+2025-09-23T00:50:55.486Z [INFO]: Collecting page data ...
+2025-09-23T00:50:55.895Z [WARNING]: Error: supabaseKey is required.
+                                    at new tL (/codebuild/output/src674058264/src/doctorquest/.next/server/chunks/9498.js:21:82809)
+                                    at tN (/codebuild/output/src674058264/src/doctorquest/.next/server/chunks/9498.js:21:87053)
+                                    at 85219 (/codebuild/output/src674058264/src/doctorquest/.next/server/app/api/emails/process-queue/route.js:1:794)
+                                    at t (/codebuild/output/src674058264/src/doctorquest/.next/server/webpack-runtime.js:1:128)
+                                    at o (/codebuild/output/src674058264/src/doctorquest/.next/server/app/api/emails/process-queue/route.js:130:4630)
+                                    at /codebuild/output/src674058264/src/doctorquest/.next/server/app/api/emails/process-queue/route.js:130:4673
+                                    at t.X (/codebuild/output/src674058264/src/doctorquest/.next/server/webpack-runtime.js:1:1206)
+                                    at /codebuild/output/src674058264/src/doctorquest/.next/server/app/api/emails/process-queue/route.js:130:4643
+                                    at Object.<anonymous> (/codebuild/output/src674058264/src/doctorquest/.next/server/app/api/emails/process-queue/route.js:130:4701)
+                                    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-23T00:50:55.899Z [WARNING]: 
+2025-09-23T00:50:55.899Z [WARNING]: > Build error occurred
+                                    Error: Failed to collect page data for /api/emails/process-queue
+                                    at /codebuild/output/src674058264/src/doctorquest/node_modules/next/dist/build/utils.js:1269:15
+                                    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+                                    type: 'Error'
+                                    }
+2025-09-23T00:50:55.914Z [ERROR]: !!! Build failed
+2025-09-23T00:50:55.914Z [INFO]: Please read more about Amplify Hosting's support for SSR frameworks to find if your build failure is related to an unsupported feature: https://docs.aws.amazon.com/amplify/latest/userguide/amplify-ssr-framework-support.html. You may also find this troubleshooting guide useful: https://docs.aws.amazon.com/amplify/latest/userguide/troubleshooting-ssr-deployment.html
+2025-09-23T00:50:55.914Z [ERROR]: !!! Error: Command failed with exit code 1
+2025-09-23T00:50:55.914Z [INFO]: # Starting environment caching...
+2025-09-23T00:50:55.914Z [INFO]: # Environment caching completed
+

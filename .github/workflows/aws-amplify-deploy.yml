@@ -1,0 +1,143 @@
+name: AWS Amplify Deploy
+
+on:
+  push:
+    branches: [ master, main ]
+  pull_request:
+    branches: [ master, main ]
+
+env:
+  AWS_REGION: us-east-1
+  NODE_VERSION: '18.x'
+
+jobs:
+  test:
+    name: Test Application
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    - name: Setup Node.js
+      uses: actions/setup-node@v3
+      with:
+        node-version: ${{ env.NODE_VERSION }}
+        cache: 'npm'
+
+    - name: Install dependencies
+      run: npm ci
+
+    - name: Run type check
+      run: npm run type-check
+      continue-on-error: true
+
+    - name: Run linter
+      run: npm run lint
+      continue-on-error: true
+
+    - name: Build application
+      run: npm run build
+      env:
+        NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+        NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+
+  deploy:
+    name: Deploy to AWS Amplify
+    needs: test
+    runs-on: ubuntu-latest
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/main')
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    - name: Configure AWS credentials
+      uses: aws-actions/configure-aws-credentials@v2
+      with:
+        aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+        aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+        aws-region: ${{ env.AWS_REGION }}
+
+    - name: Trigger Amplify deployment
+      run: |
+        # Get Amplify App ID
+        APP_ID=$(aws amplify list-apps --query "apps[?name=='doctorquest-platform'].appId" --output text)
+
+        if [ -z "$APP_ID" ]; then
+          echo "Amplify app not found. Please create it first via AWS Console."
+          exit 1
+        fi
+
+        # Start deployment job
+        JOB_ID=$(aws amplify start-job \
+          --app-id $APP_ID \
+          --branch-name master \
+          --job-type RELEASE \
+          --query 'jobSummary.jobId' \
+          --output text)
+
+        echo "Deployment started with Job ID: $JOB_ID"
+
+        # Wait for deployment to complete
+        while true; do
+          STATUS=$(aws amplify get-job \
+            --app-id $APP_ID \
+            --branch-name master \
+            --job-id $JOB_ID \
+            --query 'job.summary.status' \
+            --output text)
+
+          echo "Current status: $STATUS"
+
+          if [ "$STATUS" = "SUCCEED" ]; then
+            echo "Deployment completed successfully!"
+            break
+          elif [ "$STATUS" = "FAILED" ] || [ "$STATUS" = "CANCELLED" ]; then
+            echo "Deployment failed with status: $STATUS"
+            exit 1
+          fi
+
+          sleep 30
+        done
+
+        # Get app URL
+        APP_URL=$(aws amplify get-app \
+          --app-id $APP_ID \
+          --query 'app.defaultDomain' \
+          --output text)
+
+        echo "Application deployed to: https://master.$APP_URL"
+
+    - name: Notify Sentry of deployment
+      if: success()
+      run: |
+        if [ ! -z "${{ secrets.SENTRY_AUTH_TOKEN }}" ]; then
+          curl -sL https://sentry.io/get-cli/ | bash
+          export SENTRY_AUTH_TOKEN=${{ secrets.SENTRY_AUTH_TOKEN }}
+          export SENTRY_ORG=doctorquest
+          export SENTRY_PROJECT=doctorquest-platform
+          VERSION=$(git rev-parse --short HEAD)
+          sentry-cli releases new -p $SENTRY_PROJECT $VERSION
+          sentry-cli releases set-commits --auto $VERSION
+          sentry-cli releases finalize $VERSION
+          sentry-cli releases deploys $VERSION new -e production
+        fi
+      continue-on-error: true
+
+  notify:
+    name: Notify Status
+    needs: [test, deploy]
+    runs-on: ubuntu-latest
+    if: always()
+
+    steps:
+    - name: Send notification
+      run: |
+        if [ "${{ needs.deploy.result }}" = "success" ]; then
+          echo "✅ Deployment successful!"
+          # Add Slack/Discord/Email notification here if needed
+        else
+          echo "❌ Deployment failed!"
+          # Add failure notification here
+        fi

@@ -1,0 +1,46 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc:*)",
+      "Bash(python:*)",
+      "Bash(dir:*)",
+      "Bash(powershell:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm run dev:*)",
+      "Bash(tasklist)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run type-check:*)",
+      "Bash(npm run lint)",
+      "Bash(move \"src\\app\\precos\" \"src\\app\\assinatura\")",
+      "Bash(mv:*)",
+      "Bash(git clone:*)",
+      "Bash(node:*)",
+<<<<<<< HEAD
+      "Bash(git remote set-url:*)",
+      "Bash(git add:*)",
+      "Bash(git pull:*)",
+      "Bash(git commit:*)"
+=======
+      "Bash(git remote add:*)",
+      "Bash(git add:*)",
+      "Bash(git rm:*)",
+      "Bash(git push:*)",
+      "Bash(npm i:*)",
+      "Bash(vercel login:*)",
+      "Bash(vercel:*)",
+      "Bash(git config:*)",
+      "Bash(git log:*)",
+      "Bash(git remote remove:*)",
+      "Bash(git remote:*)",
+      "Bash(git reset:*)",
+      "Bash(git commit:*)",
+      "Bash(git ls-remote:*)",
+      "Bash(curl:*)"
+>>>>>>> 5c99771b0bc2a000ec67f091147239309f5c2641
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

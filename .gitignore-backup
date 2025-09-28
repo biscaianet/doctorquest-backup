@@ -1,0 +1,18 @@
+# Backup repository - exclude files with secrets and large files
+vercel-env-setup.md
+aws_config.md
+awscliv2.zip
+*.zip
+*.tar.gz
+
+# Environment files
+.env*
+!.env.example
+
+# Logs
+*.log
+
+# Large files
+*.mp4
+*.mov
+*.avi

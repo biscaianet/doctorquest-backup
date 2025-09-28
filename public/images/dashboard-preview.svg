@@ -1,0 +1,115 @@
+<svg width="1248" height="765" viewBox="0 0 1248 765" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="primaryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1FB98A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6C4FE6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8fafc;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1248" height="765" fill="#f8fafc"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1248" height="80" fill="url(#primaryGradient)"/>
+
+  <!-- Logo area -->
+  <rect x="24" y="20" width="40" height="40" rx="8" fill="#ffffff" opacity="0.2"/>
+  <text x="80" y="45" font-family="system-ui" font-size="24" font-weight="bold" fill="white">DoctorQuest</text>
+
+  <!-- Navigation -->
+  <rect x="1000" y="25" width="80" height="30" rx="15" fill="#ffffff" opacity="0.2"/>
+  <rect x="1100" y="25" width="100" height="30" rx="15" fill="#ffffff" opacity="0.3"/>
+
+  <!-- Sidebar -->
+  <rect x="0" y="80" width="280" height="685" fill="#ffffff"/>
+  <rect x="0" y="80" width="280" height="1" fill="#e2e8f0"/>
+
+  <!-- Sidebar items -->
+  <rect x="24" y="120" width="232" height="40" rx="8" fill="#1FB98A" opacity="0.1"/>
+  <circle cx="44" cy="140" r="8" fill="#1FB98A"/>
+  <text x="64" y="145" font-family="system-ui" font-size="14" font-weight="500" fill="#1e293b">Dashboard</text>
+
+  <rect x="24" y="170" width="232" height="40" rx="8" fill="transparent"/>
+  <circle cx="44" cy="190" r="8" fill="#64748b"/>
+  <text x="64" y="195" font-family="system-ui" font-size="14" fill="#64748b">Cursos</text>
+
+  <rect x="24" y="220" width="232" height="40" rx="8" fill="transparent"/>
+  <circle cx="44" cy="240" r="8" fill="#64748b"/>
+  <text x="64" y="245" font-family="system-ui" font-size="14" fill="#64748b">Quiz</text>
+
+  <rect x="24" y="270" width="232" height="40" rx="8" fill="transparent"/>
+  <circle cx="44" cy="290" r="8" fill="#64748b"/>
+  <text x="64" y="295" font-family="system-ui" font-size="14" fill="#64748b">Conquistas</text>
+
+  <!-- Main content area -->
+  <rect x="280" y="80" width="968" height="685" fill="#f1f5f9"/>
+
+  <!-- Welcome card -->
+  <rect x="320" y="120" width="888" height="120" rx="12" fill="url(#cardGradient)" filter="drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1))"/>
+  <text x="350" y="160" font-family="system-ui" font-size="28" font-weight="bold" fill="#1e293b">Bem-vindo ao DoctorQuest! 🏥</text>
+  <text x="350" y="185" font-family="system-ui" font-size="16" fill="#64748b">Continue sua jornada de aprendizado médico</text>
+  <rect x="350" y="200" width="120" height="30" rx="6" fill="url(#primaryGradient)"/>
+  <text x="395" y="220" font-family="system-ui" font-size="14" font-weight="500" fill="white">Continuar</text>
+
+  <!-- Stats cards -->
+  <rect x="320" y="260" width="200" height="140" rx="12" fill="url(#cardGradient)" filter="drop-shadow(0 2px 4px rgba(0, 0, 0, 0.05))"/>
+  <text x="340" y="290" font-family="system-ui" font-size="14" font-weight="500" fill="#64748b">Cursos Concluídos</text>
+  <text x="340" y="320" font-family="system-ui" font-size="36" font-weight="bold" fill="#1FB98A">12</text>
+  <rect x="340" y="340" width="160" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="340" y="340" width="100" height="8" rx="4" fill="#1FB98A"/>
+
+  <rect x="540" y="260" width="200" height="140" rx="12" fill="url(#cardGradient)" filter="drop-shadow(0 2px 4px rgba(0, 0, 0, 0.05))"/>
+  <text x="560" y="290" font-family="system-ui" font-size="14" font-weight="500" fill="#64748b">Quiz Realizados</text>
+  <text x="560" y="320" font-family="system-ui" font-size="36" font-weight="bold" fill="#6C4FE6">45</text>
+  <rect x="560" y="340" width="160" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="560" y="340" width="130" height="8" rx="4" fill="#6C4FE6"/>
+
+  <rect x="760" y="260" width="200" height="140" rx="12" fill="url(#cardGradient)" filter="drop-shadow(0 2px 4px rgba(0, 0, 0, 0.05))"/>
+  <text x="780" y="290" font-family="system-ui" font-size="14" font-weight="500" fill="#64748b">Pontos XP</text>
+  <text x="780" y="320" font-family="system-ui" font-size="36" font-weight="bold" fill="#f59e0b">2.850</text>
+  <rect x="780" y="340" width="160" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="780" y="340" width="140" height="8" rx="4" fill="#f59e0b"/>
+
+  <rect x="980" y="260" width="228" height="140" rx="12" fill="url(#cardGradient)" filter="drop-shadow(0 2px 4px rgba(0, 0, 0, 0.05))"/>
+  <text x="1000" y="290" font-family="system-ui" font-size="14" font-weight="500" fill="#64748b">Ranking Geral</text>
+  <text x="1000" y="320" font-family="system-ui" font-size="36" font-weight="bold" fill="#ef4444">#8</text>
+  <rect x="1000" y="340" width="188" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="1000" y="340" width="150" height="8" rx="4" fill="#ef4444"/>
+
+  <!-- Recent courses section -->
+  <text x="320" y="450" font-family="system-ui" font-size="20" font-weight="600" fill="#1e293b">Cursos Recentes</text>
+
+  <!-- Course cards -->
+  <rect x="320" y="470" width="280" height="160" rx="12" fill="url(#cardGradient)" filter="drop-shadow(0 2px 4px rgba(0, 0, 0, 0.05))"/>
+  <rect x="340" y="490" width="240" height="80" rx="8" fill="#1FB98A" opacity="0.1"/>
+  <text x="350" y="520" font-family="system-ui" font-size="16" font-weight="600" fill="#1e293b">Cardiologia Avançada</text>
+  <text x="350" y="540" font-family="system-ui" font-size="14" fill="#64748b">Módulo 3 de 8</text>
+  <rect x="350" y="550" width="220" height="4" rx="2" fill="#e2e8f0"/>
+  <rect x="350" y="550" width="82" height="4" rx="2" fill="#1FB98A"/>
+  <text x="350" y="590" font-family="system-ui" font-size="12" fill="#64748b">Dr. Silva • 45 min restantes</text>
+
+  <rect x="620" y="470" width="280" height="160" rx="12" fill="url(#cardGradient)" filter="drop-shadow(0 2px 4px rgba(0, 0, 0, 0.05))"/>
+  <rect x="640" y="490" width="240" height="80" rx="8" fill="#6C4FE6" opacity="0.1"/>
+  <text x="650" y="520" font-family="system-ui" font-size="16" font-weight="600" fill="#1e293b">Radiologia Básica</text>
+  <text x="650" y="540" font-family="system-ui" font-size="14" fill="#64748b">Módulo 1 de 6</text>
+  <rect x="650" y="550" width="220" height="4" rx="2" fill="#e2e8f0"/>
+  <rect x="650" y="550" width="55" height="4" rx="2" fill="#6C4FE6"/>
+  <text x="650" y="590" font-family="system-ui" font-size="12" fill="#64748b">Dra. Costa • Novo curso</text>
+
+  <rect x="920" y="470" width="288" height="160" rx="12" fill="url(#cardGradient)" filter="drop-shadow(0 2px 4px rgba(0, 0, 0, 0.05))"/>
+  <rect x="940" y="490" width="248" height="80" rx="8" fill="#f59e0b" opacity="0.1"/>
+  <text x="950" y="520" font-family="system-ui" font-size="16" font-weight="600" fill="#1e293b">Anatomia Humana</text>
+  <text x="950" y="540" font-family="system-ui" font-size="14" fill="#64748b">Completo</text>
+  <rect x="950" y="550" width="228" height="4" rx="2" fill="#f59e0b"/>
+  <text x="950" y="590" font-family="system-ui" font-size="12" fill="#64748b">Prof. Santos • Certificado obtido</text>
+
+  <!-- Achievement notification -->
+  <rect x="980" y="650" width="220" height="80" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="1010" cy="680" r="12" fill="#f59e0b"/>
+  <text x="1030" y="675" font-family="system-ui" font-size="14" font-weight="600" fill="#92400e">Nova Conquista!</text>
+  <text x="1030" y="695" font-family="system-ui" font-size="12" fill="#92400e">Estudante Dedicado 🏆</text>
+</svg>

@@ -1,0 +1,18 @@
+# Sentry Configuration for DoctorQuest
+# Adicione ao seu .env.local
+
+# DSN do projeto (obrigatório)
+# Obtenha em: https://sentry.io/settings/doctorquest/projects/doctorquest-platform/keys/
+NEXT_PUBLIC_SENTRY_DSN=https://your-dsn@your-org.ingest.sentry.io/your-project-id
+
+# Token de autenticação (opcional - para releases)
+# Gere em: https://sentry.io/settings/account/api/auth-tokens/
+# Scopes: project:read, project:releases, project:write, org:read
+SENTRY_AUTH_TOKEN=sntrys_your_auth_token
+
+# Configurações da organização
+SENTRY_ORG=doctorquest
+SENTRY_PROJECT=doctorquest-platform
+
+# Configurações de ambiente
+NODE_ENV=production

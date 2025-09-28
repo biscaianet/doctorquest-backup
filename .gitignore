@@ -1,0 +1,158 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Next.js
+/.next/
+/out/
+
+# Production
+/build
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env files
+.env*.local
+.env
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Supabase
+.supabase
+
+# Arquivos sensíveis e de desenvolvimento
+.claude/settings.local.json
+.mcp.json
+
+# Documentação e arquivos internos
+CURSOS/
+ERROS/
+MERCADOPAGO/
+PLANO BD/
+logotipo/
+*.bat
+*.ps1
+nul
+
+# Arquivos de documentação interna sensível
+SISTEMA_INSCRICAO_GUIA.md
+TESTE_CORRECAO.md
+mercadopago_1.md
+prompt_inicial.md
+prompt_mercadopago_pro.md
+
+# Arquivos temporários e de backup
+1.jpg
+*.bak
+
+# Scripts de banco de dados com dados sensíveis
+database-migration-subscription.sql
+setup-database.sql
+
+# Arquivos de configuração local do Supabase
+supabase/
+
+# MCP tools
+mcp-send-email/
+# Proteção adicional contra vazamento de dados
+# Arquivos de backup e configuração
+*.backup
+*.dump
+*.sql.gz
+*.env.backup
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Arquivos Python gerados para processamento de dados
+*.py
+*.csv
+*.xlsx
+*.xls
+
+# Logs sensíveis
+error.log
+access.log
+auth.log
+
+# Arquivos de sessão
+sessions/
+temp/
+tmp/
+
+# Proteção contra print screen e cópia de conteúdo
+# (implementação adicional via CSS e JS)
+*.screenshot
+screenshots/
+
+# Dados de desenvolvimento não devem ir para produção
+dev-data/
+test-data/
+mock-data/
+
+# Arquivos específicos de configuração sensível
+claude-settings.json
+.mcp.json
+.claude/
+
+# Variáveis de ambiente de teste
+.env.development
+.env.test
+.env.production
+
+# Certificados e chaves
+certificates/
+ssl/
+*.cert
+*.crt
+
+# Dados de usuários e uploads
+uploads/
+user-data/
+public/uploads/
+
+# Cache e builds
+.cache/
+dist/
+.turbo/
+
+# IDE e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dados de teste que nunca devem ir para produção
+__tests__/fixtures/
+cypress/fixtures/sensitive/
+
+# Proteção adicional GitHub
+.github/workflows/*.secret
+.ssh/
+*.private
+*.confidential
+
+# Proteção contra vazamento de dados pessoais
+personal-info/
+medical-data/
+patient-records/
+
+.vercel
